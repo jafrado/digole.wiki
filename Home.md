@@ -20,7 +20,7 @@ The Digole HW module is setup as below. Pin-out for the module is from the Digol
 ![HW Setup Diagram](http://realflightsystems.com/techpubs/digole/hw_setup_ttl2323v3.jpg)
 
 # API Documentation
-Doxygen is used for[http://realflightsystems.com/techpubs/digole/html/](API Documentation)
+Doxygen is used for [API Documentation](http://realflightsystems.com/techpubs/digole/html/index.html)
 
 # Porting
 Relevant porting files and API's are defined in io.c and serial.c for the Linux platform
