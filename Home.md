@@ -33,7 +33,7 @@ Some snapshots are shown below.
 ![Rendered text](http://realflightsystems.com/techpubs/digole/text_rendered.jpg)
 ![Blackrock Truecolor Image](http://realflightsystems.com/techpubs/digole/Aidain_Sojourner_ID2015_BR_4thofJuplaya_160x120_rendered.JPG)
 
-A mandelbrot fractal generator program which outputs PNG has been modified to use the display library.
+A [mandelbrot fractal generator](http://www.physics.emory.edu/faculty/weeks//software/mand.html) program which outputs PNG has been modified to use the display library.
  ![Mandelbrot image](http://realflightsystems.com/techpubs/digole/mandelbrot.jpg)
 
 Additional utilities and test applications may be provided in the future.
