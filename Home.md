@@ -19,6 +19,9 @@ For more information on the FTDI USB->Serial Adapter Cable, see also: http://www
 The Digole HW module is setup as below. Pin-out for the module is from the Digole HW Adapter manual:
 ![HW Setup Diagram](http://realflightsystems.com/techpubs/digole/hw_setup_ttl2323v3.jpg)
 
+# API Documentation
+Doxygen is used for[http://realflightsystems.com/techpubs/digole/html/](API Documentation)
+
 # Porting
 Relevant porting files and API's are defined in io.c and serial.c for the Linux platform
 
@@ -31,6 +34,12 @@ Additional utilities and test applications may be provided in the future.
 See also: http://www.digole.com/index.php?productID=859
 
 See also: http://www.digole.com//images/file/Tech_Data/Digole_Serial_Display_Adapter-Manual.pdf
+
+## Software
+
+The software is written in C99, Linux kernel coding style and is distributed under the MIT License.
+Doxygen is used for[http://realflightsystems.com/techpubs/digole/html/](API Documentation)
+
 
 ## Copyright
     Copyright (C) 2016 Real Flight Systems 
