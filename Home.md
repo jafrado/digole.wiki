@@ -2,7 +2,7 @@
 
 This library implements Text and Graphics functionality for the Digole Serial OLED Display modules made by Digole . Tested and verified with [Digole 1.8" Serial: UART/I2C/SPI OLED True Color 160x128  OLED Module DS160128COLED-46](http://www.digole.com/index.php?productID=859)
 
-# HW Setup
+# Serial HW Setup
 For testing and initial bringup, the core library runs on Linux via USB Serial and only 3 wires (TXD, VCC, GND) are soldered to the module. Pinout is defined as below:
 
     Black - Ground (connect to ground on OLED module)
@@ -14,9 +14,27 @@ For testing and initial bringup, the core library runs on Linux via USB Serial a
 
 For more information on the FTDI USB->Serial Adapter Cable, see also: http://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_TTL-232R_CABLES.pdf
 
-# Module Connections
+# Serial Module Connections
 The Digole HW module is setup as below. Pin-out for the module is from the Digole HW Adapter manual:
 ![HW Setup Diagram](http://realflightsystems.com/techpubs/digole/hw_setup_ttl2323v3.jpg)
+
+# Raspberry Pi SPI Connections
+
+For real applications, the SPI port on Raspberry PI is supported by connecting the module 
+to the pinouts as below. 200Kbps SPI mode is used, which is the maximum speed supported by the module.
+
+# SPI Module Connections
+
+The SPI module interface on Raspberry Pi is interfaced to the Digole module using the pin mapping below.
+
+Pi GND - Digole GND
+Pi 3.3V - Digole VCC
+Pi CE1 - Digole SS (Shift Select)
+Pi SCK - Digole CLK/SCL
+Pi MOSI - Digole DATA
+![HW Setup Diagram](https://raw.githubusercontent.com/jafrado/digole/master/doc/digole-pi0.jpg)
+
+
 
 # API Documentation
 Doxygen is used for [API Documentation](http://realflightsystems.com/techpubs/digole/html/index.html)
