@@ -1,6 +1,6 @@
 # Overview
 
-This library implements Text and Graphics functionality for the Digole Serial OLED Display modules made by Digole . Tested and verified with [Digole 1.8" Serial: UART/I2C/SPI OLED True Color 160x128  OLED Module DS160128COLED-46](http://www.digole.com/index.php?productID=859)
+This library implements Text and Graphics functionality for the Digole Serial OLED Display modules made by Digole . Tested and verified with [Digole 1.8" Serial: UART/I2C/SPI OLED True Color 160x128  OLED Module DS160128COLED-46](http://www.digole.com/index.php?productID=859). Support for Serial and SPI under Linux is provided. 
 
 # Serial HW Setup
 For testing and initial bringup, the core library runs on Linux via USB Serial and only 3 wires (TXD, VCC, GND) are soldered to the module. Pinout is defined as below:
@@ -50,7 +50,11 @@ Some snapshots are shown below.
 A [mandelbrot fractal generator](http://www.physics.emory.edu/faculty/weeks//software/mand.html) program which outputs PNG has been modified to use the display library.
  ![Mandelbrot image](http://realflightsystems.com/techpubs/digole/mandelbrot.jpg)
 
-Additional utilities and test applications may be provided in the future.
+A [Front Instrument Panel](https://raw.githubusercontent.com/jafrado/digole/master/doc/fip.jpg) demo which shows how to make simple controls and UI elements.
+
+img_load is an application for loading the background image and setting startup options; you can use this to program the default start-up screen when the module boots.
+
+Support for Raspberry PI SPI port was recently added, additional utilities and test applications may be provided in the future.
 
 # Reference
 
