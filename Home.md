@@ -40,21 +40,23 @@ Doxygen is used for [API Documentation](http://realflightsystems.com/techpubs/di
 Relevant porting files and API's are defined in io.c and serial.c for the Linux platform
 
 # Testing
-A test application (oledtest) is provided to verify the functionality and perform testing.
+## oledtest
+A test application is provided to verify the functionality and perform testing.
 Some snapshots are shown below.
 ![Black cat image](http://realflightsystems.com/techpubs/digole/black-cat-128x128_rendered.jpg)
 ![Bahamas image](http://realflightsystems.com/techpubs/digole/bahamas3_160x108_rendered.jpg)
 ![Rendered text](http://realflightsystems.com/techpubs/digole/text_rendered.jpg)
 ![Blackrock Truecolor Image](http://realflightsystems.com/techpubs/digole/Aidain_Sojourner_ID2015_BR_4thofJuplaya_160x120_rendered.JPG)
 
+# Sample Applications
+## mandelbrot
 A [mandelbrot fractal generator](http://www.physics.emory.edu/faculty/weeks//software/mand.html) program which outputs PNG has been modified to use the display library.
  ![Mandelbrot image](http://realflightsystems.com/techpubs/digole/mandelbrot.jpg)
-
-A [Front Instrument Panel](https://raw.githubusercontent.com/jafrado/digole/master/doc/fip.jpg) demo which shows how to make simple controls and UI elements.
-
+## fip
+A demo which shows how to make simple controls and UI elements.
+![Front Instrument Panel Image](https://raw.githubusercontent.com/jafrado/digole/master/doc/fip.jpg) 
+## img_load
 img_load is an application for loading the background image and setting startup options; you can use this to program the default start-up screen when the module boots.
-
-Support for Raspberry PI SPI port was recently added, additional utilities and test applications may be provided in the future.
 
 # Reference
 
