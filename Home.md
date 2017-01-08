@@ -23,15 +23,12 @@ The Digole HW module is setup as below. Pin-out for the module is from the Digol
 For real applications, the SPI port on Raspberry PI is supported by connecting the module 
 to the pinouts as below. 200Kbps SPI mode is used, which is the maximum speed supported by the module.
 
-# SPI Module Connections
+    Pi GND - Digole GND
+    Pi 3.3V - Digole VCC
+    Pi CE1 - Digole SS (Shift Select)
+    Pi SCK - Digole CLK/SCL
+    Pi MOSI - Digole DATA
 
-The SPI module interface on Raspberry Pi is interfaced to the Digole module using the pin mapping below.
-
-Pi GND - Digole GND
-Pi 3.3V - Digole VCC
-Pi CE1 - Digole SS (Shift Select)
-Pi SCK - Digole CLK/SCL
-Pi MOSI - Digole DATA
 ![HW Setup Diagram](https://raw.githubusercontent.com/jafrado/digole/master/doc/digole-pi0.jpg)
 
 
